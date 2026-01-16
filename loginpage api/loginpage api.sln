@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "loginpage api", "loginpage api\loginpage api.csproj", "{7E338189-3CEA-48CC-B7C1-2571F23672DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E338189-3CEA-48CC-B7C1-2571F23672DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E338189-3CEA-48CC-B7C1-2571F23672DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E338189-3CEA-48CC-B7C1-2571F23672DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E338189-3CEA-48CC-B7C1-2571F23672DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9E1CC06F-986C-43E7-9590-5ADB48BD0A8D}
+	EndGlobalSection
+EndGlobal
